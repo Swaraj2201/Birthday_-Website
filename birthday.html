@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday 💕</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div id="particles"></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="birthday.html">Birthday</a>
+        <a href="memories.html">Memories</a>
+        <a href="letter.html">Letter</a>
+        <a href="timeline.html">Our Timeline</a>
+        <a href="open-when.html">Open When</a>
+        <a href="awards.html">Bestie Awards</a>
+        <a href="bucket-list.html">Bucket List</a>
+        <a href="quiz.html">Bestie Quiz</a>
+        <a href="promises.html">Promises</a>
+        <a href="surprise.html">Surprise</a>
+        <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+    </nav>
+
+
+    <main class="birthday-page">
+
+        <p class="small-title">
+            TODAY IS YOUR SPECIAL DAY
+        </p>
+
+        <h1>
+            Happy Birthday
+            <span>Blooomieeee!</span> 🎉
+        </h1>
+
+
+        <div class="photo-container">
+
+            <div class="glow-ring"></div>
+
+            <img src="D:\Jui\WhatsApp Image 2026-12-26 at 10.45.11 PM.jpeg"
+                 alt="Bestie"
+                 onerror="this.style.display='none'">
+
+            <div class="photo-placeholder">
+                👩‍❤️‍👩
+            </div>
+
+        </div>
+
+
+        <p class="birthday-message">
+
+            To my partner in crime,
+            thank you for all the laughs,
+            crazy moments and unforgettable memories.
+
+            <br><br>
+
+            You deserve all the happiness
+            in the world today and always. 💖
+
+        </p>
+
+
+        <!-- COUNTDOWN -->
+
+        <div class="countdown">
+
+            <div>
+                <strong id="days">17</strong>
+                <small>Days</small>
+            </div>
+
+            <div>
+                <strong id="hours">409</strong>
+                <small>Hours</small>
+            </div>
+
+            <div>
+                <strong id="minutes">52</strong>
+                <small>Minutes</small>
+            </div>
+
+            <div>
+                <strong id="seconds">30</strong>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+
+        <div class="buttons">
+
+            <button onclick="celebrate()"
+                    class="btn">
+
+                🎉 Celebrate
+
+            </button>
+
+
+            <button onclick="startMusic()"
+                    class="btn secondary">
+
+                🎵 Play Music
+
+            </button>
+
+        </div>
+
+
+        <div class="scroll-hint">
+            ↓ There is more waiting for you ↓
+        </div>
+
+    
+<section class="extra-section">
+  <p class="extra-kicker">TODAY, TOMORROW AND EVERY DAY AFTER</p>
+  <h2 class="section-heading">A new chapter begins <span>today</span> 🎂</h2>
+  <p class="long-copy">A birthday is not just about getting older. It is a chance to look at how far you have come, appreciate the person you are becoming and get excited about everything still waiting for you. I hope this new chapter is gentle when you need peace, exciting when you need adventure and full of people who celebrate your happiness sincerely.</p>
+  <div class="extra-grid">
+    <article class="extra-card"><span class="extra-icon">🌻</span><h3>More reasons to smile</h3><p>May you find joy in little things: a favourite song at the right moment, a message you were hoping for, a beautiful evening sky or a plan that turns into a perfect day.</p></article>
+    <article class="extra-card"><span class="extra-icon">🚀</span><h3>More dreams coming true</h3><p>May you surprise yourself with what you can achieve. Take chances, learn new things, make mistakes without giving up and never make your dreams smaller to fit someone else's expectations.</p></article>
+    <article class="extra-card"><span class="extra-icon">💞</span><h3>More unforgettable moments</h3><p>May this year bring spontaneous trips, long conversations, silly photographs, celebrations and memories that make you smile years from now.</p></article>
+  </div>
+  <h2 class="section-heading">My birthday wish for you 💫</h2>
+  <p class="long-copy">I wish you confidence on the days you question yourself, patience when life moves slowly, courage when something feels unfamiliar and peace when you need to rest. I hope you never forget that you are allowed to grow, change your mind, start again and choose happiness. Happy birthday, bestie. Make this year yours.</p>
+  <div class="buttons"><a class="btn" href="letter.html">Read your letter 💌</a><a class="btn secondary" href="surprise.html">Find the final surprise 🎁</a></div>
+</section>
+
+</main>
+
+
+    <audio id="birthdayMusic"
+           loop>
+
+        <source src="music.mp3"
+                type="audio/mpeg">
+
+    </audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

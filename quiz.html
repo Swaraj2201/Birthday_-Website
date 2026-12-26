@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bestie Quiz 💞</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="particles"></div>
+<nav>
+        <a href="index.html">Home</a>
+        <a href="birthday.html">Birthday</a>
+        <a href="memories.html">Memories</a>
+        <a href="letter.html">Letter</a>
+        <a href="timeline.html">Our Timeline</a>
+        <a href="open-when.html">Open When</a>
+        <a href="awards.html">Bestie Awards</a>
+        <a href="bucket-list.html">Bucket List</a>
+        <a href="quiz.html">Bestie Quiz</a>
+        <a href="promises.html">Promises</a>
+        <a href="surprise.html">Surprise</a>
+        <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+    </nav>
+<main class="extra-page">
+<div class="extra-wrap">
+<p class="extra-kicker">A VERY SERIOUS FRIENDSHIP TEST</p>
+<h1>How Well Do You Know <span>Us?</span> 💞</h1>
+<p class="lead">Three questions, absolutely no scientific value, and a 100% guaranteed smile.</p>
+
+<p class="lead">A tiny quiz about our friendship. No pressure — the only passing grade is having fun.</p>
+<div id="quizArea">
+  <div class="quiz-question"><h3>1. What is the best ingredient for a perfect day?</h3><button class="quiz-option" onclick="answerQuiz(this,1)">A spontaneous plan</button><button class="quiz-option" onclick="answerQuiz(this,0)">A strict timetable</button><button class="quiz-option" onclick="answerQuiz(this,1)">Good food and great company</button></div>
+  <div class="quiz-question"><h3>2. What should we collect more of?</h3><button class="quiz-option" onclick="answerQuiz(this,1)">Photos and memories</button><button class="quiz-option" onclick="answerQuiz(this,0)">Unread messages</button><button class="quiz-option" onclick="answerQuiz(this,1)">Inside jokes</button></div>
+  <div class="quiz-question"><h3>3. The official friendship motto?</h3><button class="quiz-option" onclick="answerQuiz(this,1)">Together, we make the best stories</button><button class="quiz-option" onclick="answerQuiz(this,0)">Let's be boring forever</button><button class="quiz-option" onclick="answerQuiz(this,1)">A little chaos, a lot of love</button></div>
+</div>
+<p id="quizResult" class="result-note">Choose your answers to reveal your friendship energy 💞</p>
+<button class="btn secondary" onclick="resetQuiz()">↺ Try again</button>
+
+</div>
+
+<section class="extra-section">
+  <p class="extra-kicker">BONUS ROUND</p>
+  <h2 class="section-heading">The unofficial friendship <span>personality report</span> 🧠</h2>
+  <div class="extra-grid">
+    <article class="extra-card"><span class="extra-icon">😂</span><h3>If you laugh at the same silly thing</h3><p>You have discovered a shared sense of humour. This is a powerful friendship skill and should be used responsibly in public places.</p></article>
+    <article class="extra-card"><span class="extra-icon">🫶</span><h3>If you can sit in comfortable silence</h3><p>That is a lovely kind of ease. Not every moment needs a conversation; sometimes being together is already enough.</p></article>
+    <article class="extra-card"><span class="extra-icon">📱</span><h3>If you send random updates</h3><p>You have mastered the art of including someone in the tiny details of your day. A small message can make distance feel shorter.</p></article>
+  </div>
+  <p class="long-copy">This quiz is just for fun. Real friendship cannot be measured by a score, a perfect answer or how many memories someone can recall on demand. It grows through respect, honesty, patience, laughter and the effort to keep showing up for one another.</p>
+</section>
+
+</main>
+<script src="script.js"></script>
+    <script src="extra.js"></script>
+</body>
+</html>

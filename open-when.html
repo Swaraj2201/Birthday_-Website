@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open When 💌</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="particles"></div>
+<nav>
+        <a href="index.html">Home</a>
+        <a href="birthday.html">Birthday</a>
+        <a href="memories.html">Memories</a>
+        <a href="letter.html">Letter</a>
+        <a href="timeline.html">Our Timeline</a>
+        <a href="open-when.html">Open When</a>
+        <a href="awards.html">Bestie Awards</a>
+        <a href="bucket-list.html">Bucket List</a>
+        <a href="quiz.html">Bestie Quiz</a>
+        <a href="promises.html">Promises</a>
+        <a href="surprise.html">Surprise</a>
+        <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+    </nav>
+<main class="extra-page">
+<div class="extra-wrap">
+<p class="extra-kicker">LITTLE NOTES FOR EVERY MOOD</p>
+<h1>Open <span>When...</span> 💌</h1>
+<p class="lead">Six tiny letters for six different days. Pick the one that feels like today.</p>
+
+<div class="extra-grid open-when-grid">
+  <div><button onclick="showOpenWhen('sad')">🌧️ Open when you're sad</button></div>
+  <div><button onclick="showOpenWhen('miss')">💌 Open when you miss me</button></div>
+  <div><button onclick="showOpenWhen('doubt')">🌟 Open when you doubt yourself</button></div>
+  <div><button onclick="showOpenWhen('laugh')">😂 Open when you need a laugh</button></div>
+  <div><button onclick="showOpenWhen('tired')">☁️ Open when you're tired</button></div>
+  <div><button onclick="showOpenWhen('celebrate')">🥳 Open when something goes right</button></div>
+</div>
+<div id="openWhenPanel" class="reveal-panel"><h2 id="openWhenTitle">A little note for you 💖</h2><p id="openWhenText">Choose one of the letters above.</p></div>
+<p class="lead">A tiny pocket-sized reminder: you never have to earn your place in someone's life by being cheerful all the time.</p>
+
+</div>
+
+<section class="extra-section">
+  <p class="extra-kicker">SAVE THESE WORDS FOR LATER</p>
+  <h2 class="section-heading">A note for the days <span>you need one</span> 🌷</h2>
+  <div class="extra-grid">
+    <article class="extra-card"><span class="extra-icon">🌧️</span><h3>On difficult days</h3><p>You are allowed to have a hard day without calling your whole life hard. Take things one moment at a time. You deserve patience, especially from yourself.</p></article>
+    <article class="extra-card"><span class="extra-icon">🌱</span><h3>When you are starting again</h3><p>A fresh start is not proof that you failed. It is proof that you are willing to try again with everything you have learned.</p></article>
+    <article class="extra-card"><span class="extra-icon">🦋</span><h3>When you are changing</h3><p>You are allowed to outgrow old habits, discover new interests and become someone you are proud of. Growth does not make your past self less valuable.</p></article>
+    <article class="extra-card"><span class="extra-icon">☀️</span><h3>When life feels beautiful</h3><p>Pause long enough to notice it. Take the photo, remember the feeling and let yourself enjoy the good moment without worrying about what comes next.</p></article>
+  </div>
+  <p class="long-copy">These notes are little reminders, not rules. You can come back to them whenever you need a softer thought. And if none of the words fit the day you are having, that is okay too. You do not have to force a smile. Just take care of yourself and remember that you are important.</p>
+</section>
+
+</main>
+<script src="script.js"></script>
+    <script src="extra.js"></script>
+</body>
+</html>
